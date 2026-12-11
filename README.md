@@ -9,7 +9,7 @@ The project is receive-only. It never transmits.
 
 *A 5-second live capture centered on 100.9 MHz, recorded on the Raspberry Pi 5 with an RTL-SDR and drawn with `rfmon capture` and `rfmon waterfall`. The bright band in the middle is the 100.9 MHz FM station; other signals show at about 100.1 and 101.7 MHz. Time runs upward.*
 
-**Status (v0.3.0):** the Pi records live radio. `rfmon capture` records IQ samples from an RTL-SDR receiver, `rfmon waterfall` turns any recording into a spectrogram image, and a systemd service records a capture at every boot. Under that sit a scripted, hardened Pi setup, checksum-verified reference recordings, a tested IQ loader, a Hann-windowed FFT, and a C++ cu8-to-cf32 converter that CI checks against the Python loader. Work is planned in Scrum sprints on Jira, and every change goes through a pull request with CI on Python 3.13 and 3.14.
+**Status (v0.3.0):** the Pi records live radio. `rfmon capture` records IQ samples from an RTL-SDR receiver, `rfmon waterfall` turns any recording into a spectrogram image, and a systemd service records a capture at every boot. Under that sit a scripted, hardened Pi setup, checksum-verified reference recordings, a tested IQ loader, a Hann-windowed FFT, and a C++ cu8-to-cf32 converter that CI checks against the Python loader. Work is planned in Scrum sprints on Jira, and every change goes through a pull request with CI on Python 3.13 and 3.14. Working on FM demodulation and SigFM metadata next.
 
 ## Quick start (on the Pi)
 
