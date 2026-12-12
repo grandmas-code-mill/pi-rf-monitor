@@ -70,6 +70,7 @@ flowchart LR
 
 1. **FM demodulation:** shift a station to the center, low-pass filter, decimate, demodulate by the phase difference between consecutive samples, apply de-emphasis, and write a 48 kHz WAV file, first from the reference recording and then from a live capture.
 2. **SigMF metadata:** replace the JSON sidecar with the SigMF standard so captures open in other SDR tools.
+3. **C++ on the edge:** implement C++ in speed-critical steps in the DSP process.
 
 The Python version is the reference implementation. The C++ cu8 converter is already verified against it in CI, and future C++ steps will be tested against it on the same inputs.
 
